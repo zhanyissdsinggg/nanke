@@ -1,0 +1,44 @@
+{
+  "references": {
+    "matches": "/assets/mobile-pages/design-reference/matches-mobile-reference.png",
+    "live": "/assets/mobile-pages/design-reference/live-mobile-reference.png",
+    "aiPredictions": "/assets/mobile-pages/design-reference/ai-predictions-mobile-reference.png",
+    "proReports": "/assets/mobile-pages/design-reference/pro-reports-mobile-reference.png",
+    "stats": "/assets/mobile-pages/design-reference/stats-mobile-reference.png",
+    "about": "/assets/mobile-pages/design-reference/about-mobile-reference.png"
+  },
+  "backgrounds": {
+    "heroStadium": "/assets/mobile-pages/backgrounds/hero-stadium-main.png",
+    "darkStadiumCard": "/assets/mobile-pages/backgrounds/dark-stadium-card.png"
+  },
+  "reports": {
+    "argentinaMexico": "/assets/mobile-pages/reports/argentina-vs-mexico-tactical-report.png",
+    "brazilPath": "/assets/mobile-pages/reports/brazil-path-to-glory-report.png",
+    "franceAttack": "/assets/mobile-pages/reports/france-attack-report.png",
+    "englandSetPiece": "/assets/mobile-pages/reports/england-set-piece-edge-report.png"
+  },
+  "logo": "/assets/mobile-pages/logos/world-cup-match-intelligence-logo.svg",
+  "flags": {
+    "argentina": "/assets/mobile-pages/flags/flag-argentina.png",
+    "mexico": "/assets/mobile-pages/flags/flag-mexico.png",
+    "france": "/assets/mobile-pages/flags/flag-france.png",
+    "australia": "/assets/mobile-pages/flags/flag-australia.png",
+    "spain": "/assets/mobile-pages/flags/flag-spain.png",
+    "germany": "/assets/mobile-pages/flags/flag-germany.png",
+    "brazil": "/assets/mobile-pages/flags/flag-brazil.png",
+    "serbia": "/assets/mobile-pages/flags/flag-serbia.png",
+    "portugal": "/assets/mobile-pages/flags/flag-portugal.png",
+    "ghana": "/assets/mobile-pages/flags/flag-ghana.png",
+    "england": "/assets/mobile-pages/flags/flag-england.png",
+    "sweden": "/assets/mobile-pages/flags/flag-sweden.png"
+  },
+  "social": {
+    "x": "/assets/mobile-pages/icons/social/x.svg",
+    "instagram": "/assets/mobile-pages/icons/social/instagram.svg",
+    "youtube": "/assets/mobile-pages/icons/social/youtube.svg",
+    "linkedin": "/assets/mobile-pages/icons/social/linkedin.svg"
+  },
+  "ui": {
+    "momentumBalance": "/assets/mobile-pages/icons/ui/momentum-balance.svg"
+  }
+}

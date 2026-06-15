@@ -1,0 +1,37 @@
+node_modules/
+.next/
+.pnpm-store/
+.tools/
+out/
+dist/
+*.log
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+api/.env
+api/.env.*
+!api/.env.example
+
+# Python local state
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Local tooling and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local visual QA screenshots
+/.codex-*.png
+/.continue*.png
+/.home-*.png
+/.final-*.png

@@ -1,0 +1,17 @@
+{
+  "reference": "/assets/live-center/design-reference/live-center-final-reference.png",
+  "backgrounds": {
+    "heroStadium": "/assets/live-center/backgrounds/live-center-hero-stadium.png",
+    "darkStadiumCard": "/assets/live-center/backgrounds/live-center-dark-stadium-card.png",
+    "referenceHeroCrop": "/assets/live-center/backgrounds/live-center-reference-hero-crop.png"
+  },
+  "logo": "/assets/live-center/logos/world-cup-match-intelligence-logo.svg",
+  "flags": {
+    "brazil": "/assets/live-center/flags/flag-brazil.png",
+    "sweden": "/assets/live-center/flags/flag-sweden.png",
+    "argentina": "/assets/live-center/flags/flag-argentina.png",
+    "mexico": "/assets/live-center/flags/flag-mexico.png",
+    "france": "/assets/live-center/flags/flag-france.png",
+    "australia": "/assets/live-center/flags/flag-australia.png"
+  }
+}

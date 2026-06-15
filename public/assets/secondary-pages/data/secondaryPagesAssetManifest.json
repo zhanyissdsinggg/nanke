@@ -1,0 +1,41 @@
+{
+  "references": {
+    "aiPredictions": "/assets/secondary-pages/design-reference/ai-predictions-reference.png",
+    "proReports": "/assets/secondary-pages/design-reference/pro-reports-reference.png",
+    "stats": "/assets/secondary-pages/design-reference/stats-reference.png",
+    "about": "/assets/secondary-pages/design-reference/about-reference.png"
+  },
+  "backgrounds": {
+    "heroStadium": "/assets/secondary-pages/backgrounds/hero-stadium-main.png",
+    "darkStadiumCard": "/assets/secondary-pages/backgrounds/dark-stadium-card.png"
+  },
+  "reports": {
+    "argentinaMexico": "/assets/secondary-pages/reports/argentina-vs-mexico-tactical-report.png",
+    "brazilPath": "/assets/secondary-pages/reports/brazil-path-to-glory-report.png",
+    "franceAttack": "/assets/secondary-pages/reports/france-attack-report.png",
+    "englandSetPiece": "/assets/secondary-pages/reports/england-set-piece-edge-report.png"
+  },
+  "logo": "/assets/secondary-pages/logos/world-cup-match-intelligence-logo.svg",
+  "flags": {
+    "argentina": "/assets/secondary-pages/flags/flag-argentina.png",
+    "mexico": "/assets/secondary-pages/flags/flag-mexico.png",
+    "france": "/assets/secondary-pages/flags/flag-france.png",
+    "australia": "/assets/secondary-pages/flags/flag-australia.png",
+    "spain": "/assets/secondary-pages/flags/flag-spain.png",
+    "germany": "/assets/secondary-pages/flags/flag-germany.png",
+    "brazil": "/assets/secondary-pages/flags/flag-brazil.png",
+    "serbia": "/assets/secondary-pages/flags/flag-serbia.png",
+    "portugal": "/assets/secondary-pages/flags/flag-portugal.png",
+    "ghana": "/assets/secondary-pages/flags/flag-ghana.png",
+    "england": "/assets/secondary-pages/flags/flag-england.png",
+    "croatia": "/assets/secondary-pages/flags/flag-croatia.png",
+    "netherlands": "/assets/secondary-pages/flags/flag-netherlands.png",
+    "sweden": "/assets/secondary-pages/flags/flag-sweden.png"
+  },
+  "social": {
+    "x": "/assets/secondary-pages/icons/social/x.svg",
+    "instagram": "/assets/secondary-pages/icons/social/instagram.svg",
+    "youtube": "/assets/secondary-pages/icons/social/youtube.svg",
+    "linkedin": "/assets/secondary-pages/icons/social/linkedin.svg"
+  }
+}

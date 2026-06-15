@@ -1,0 +1,14 @@
+{
+  "reference": "/assets/auth/design-reference/auth-login-signup-final-reference.png",
+  "backgrounds": {
+    "desktopVisualPanel": "/assets/auth/backgrounds/auth-desktop-visual-panel.png",
+    "mobileLogin": "/assets/auth/backgrounds/auth-mobile-login-bg.png",
+    "mobileSignup": "/assets/auth/backgrounds/auth-mobile-signup-bg.png",
+    "premiumGradient": "/assets/auth/backgrounds/auth-premium-dark-gradient.png"
+  },
+  "logo": "/assets/auth/logos/world-cup-match-intelligence-logo.svg",
+  "social": {
+    "google": "/assets/auth/icons/social/google.svg",
+    "apple": "/assets/auth/icons/social/apple.svg"
+  }
+}

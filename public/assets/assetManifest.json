@@ -1,0 +1,43 @@
+{
+  "designReference": "/assets/design-reference/all-pages-reference-collage.png",
+  "backgrounds": {
+    "hero": "/assets/backgrounds/hero-stadium-main.png",
+    "featuredMatch": "/assets/backgrounds/featured-match-card-bg.png",
+    "login": "/assets/backgrounds/login-stadium-bg.png"
+  },
+  "reports": {
+    "argentinaMexico": "/assets/reports/argentina-vs-mexico-tactical-report.png",
+    "brazilPath": "/assets/reports/brazil-path-to-glory-report.png",
+    "franceAttack": "/assets/reports/france-attack-report.png",
+    "englandSetPiece": "/assets/reports/england-set-piece-edge-report.png"
+  },
+  "flags": {
+    "argentina": "/assets/flags/flag-argentina.png",
+    "mexico": "/assets/flags/flag-mexico.png",
+    "france": "/assets/flags/flag-france.png",
+    "australia": "/assets/flags/flag-australia.png",
+    "spain": "/assets/flags/flag-spain.png",
+    "germany": "/assets/flags/flag-germany.png",
+    "brazil": "/assets/flags/flag-brazil.png",
+    "serbia": "/assets/flags/flag-serbia.png",
+    "portugal": "/assets/flags/flag-portugal.png",
+    "ghana": "/assets/flags/flag-ghana.png"
+  },
+  "socialIcons": {
+    "x": "/assets/icons/social/x.svg",
+    "instagram": "/assets/icons/social/instagram.svg",
+    "linkedin": "/assets/icons/social/linkedin.svg",
+    "youtube": "/assets/icons/social/youtube.svg",
+    "discord": "/assets/icons/social/discord.svg"
+  },
+  "trustedStrip": {
+    "brandPlaceholders": [
+      "/assets/trusted-strip/opta-placeholder.svg",
+      "/assets/trusted-strip/statsbomb-placeholder.svg",
+      "/assets/trusted-strip/fifa-data-placeholder.svg",
+      "/assets/trusted-strip/wyscout-placeholder.svg",
+      "/assets/trusted-strip/second-spectrum-placeholder.svg"
+    ],
+    "securityBadge": "/assets/trusted-strip/security-badge-256-bit.svg"
+  }
+}

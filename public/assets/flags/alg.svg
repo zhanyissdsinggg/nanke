@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="Algeria flag">
+  <rect width="450" height="600" fill="#006233"/>
+  <rect x="450" width="450" height="600" fill="#fff"/>
+  <circle cx="470" cy="300" r="122" fill="#d21034"/>
+  <circle cx="505" cy="300" r="96" fill="#fff"/>
+  <path fill="#d21034" d="m575 209 25 69 73-2-58 44 25 69-61-41-58 44 19-72-61-41 74-4z"/>
+</svg>

@@ -1,0 +1,2 @@
+from app.connectors.api_football_client import ApiFootballClient
+from app.connectors.openfootball_client import OpenFootballClient

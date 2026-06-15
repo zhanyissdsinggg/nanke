@@ -1,0 +1,7 @@
+<svg width="260" height="64" viewBox="0 0 260 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="32" r="25" stroke="#16C784" stroke-width="2"/>
+<circle cx="32" cy="32" r="14" fill="#F5F7FA"/>
+<path d="M32 18L43 27L39 42H25L21 27L32 18Z" fill="#06111D"/>
+<text x="72" y="29" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="1.5" fill="#FFFFFF">WORLD CUP</text>
+<text x="73" y="48" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3.5" fill="#16C784">MATCH INTELLIGENCE</text>
+</svg>

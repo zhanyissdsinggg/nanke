@@ -1,0 +1,386 @@
+[
+  {
+    "fifaCode": "ALG",
+    "name": "Algeria",
+    "iso2": "dz",
+    "emoji": "🇩🇿",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/dz.svg"
+  },
+  {
+    "fifaCode": "ARG",
+    "name": "Argentina",
+    "iso2": "ar",
+    "emoji": "🇦🇷",
+    "confederation": "CONMEBOL",
+    "flagUrl": "https://flagcdn.com/ar.svg"
+  },
+  {
+    "fifaCode": "AUS",
+    "name": "Australia",
+    "iso2": "au",
+    "emoji": "🇦🇺",
+    "confederation": "AFC",
+    "flagUrl": "https://flagcdn.com/au.svg"
+  },
+  {
+    "fifaCode": "AUT",
+    "name": "Austria",
+    "iso2": "at",
+    "emoji": "🇦🇹",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/at.svg"
+  },
+  {
+    "fifaCode": "BEL",
+    "name": "Belgium",
+    "iso2": "be",
+    "emoji": "🇧🇪",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/be.svg"
+  },
+  {
+    "fifaCode": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "iso2": "ba",
+    "emoji": "🇧🇦",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/ba.svg"
+  },
+  {
+    "fifaCode": "BRA",
+    "name": "Brazil",
+    "iso2": "br",
+    "emoji": "🇧🇷",
+    "confederation": "CONMEBOL",
+    "flagUrl": "https://flagcdn.com/br.svg"
+  },
+  {
+    "fifaCode": "CAN",
+    "name": "Canada",
+    "iso2": "ca",
+    "emoji": "🇨🇦",
+    "confederation": "CONCACAF",
+    "flagUrl": "https://flagcdn.com/ca.svg"
+  },
+  {
+    "fifaCode": "COL",
+    "name": "Colombia",
+    "iso2": "co",
+    "emoji": "🇨🇴",
+    "confederation": "CONMEBOL",
+    "flagUrl": "https://flagcdn.com/co.svg"
+  },
+  {
+    "fifaCode": "CPV",
+    "name": "Cabo Verde",
+    "iso2": "cv",
+    "emoji": "🇨🇻",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/cv.svg"
+  },
+  {
+    "fifaCode": "CRO",
+    "name": "Croatia",
+    "iso2": "hr",
+    "emoji": "🇭🇷",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/hr.svg"
+  },
+  {
+    "fifaCode": "CUW",
+    "name": "Curacao",
+    "iso2": "cw",
+    "emoji": "🇨🇼",
+    "confederation": "CONCACAF",
+    "flagUrl": "https://flagcdn.com/cw.svg"
+  },
+  {
+    "fifaCode": "CZE",
+    "name": "Czechia",
+    "iso2": "cz",
+    "emoji": "🇨🇿",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/cz.svg"
+  },
+  {
+    "fifaCode": "COD",
+    "name": "DR Congo",
+    "iso2": "cd",
+    "emoji": "🇨🇩",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/cd.svg"
+  },
+  {
+    "fifaCode": "ECU",
+    "name": "Ecuador",
+    "iso2": "ec",
+    "emoji": "🇪🇨",
+    "confederation": "CONMEBOL",
+    "flagUrl": "https://flagcdn.com/ec.svg"
+  },
+  {
+    "fifaCode": "EGY",
+    "name": "Egypt",
+    "iso2": "eg",
+    "emoji": "🇪🇬",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/eg.svg"
+  },
+  {
+    "fifaCode": "ENG",
+    "name": "England",
+    "iso2": "gb-eng",
+    "emoji": "🏴",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/gb-eng.svg"
+  },
+  {
+    "fifaCode": "FRA",
+    "name": "France",
+    "iso2": "fr",
+    "emoji": "🇫🇷",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/fr.svg"
+  },
+  {
+    "fifaCode": "GER",
+    "name": "Germany",
+    "iso2": "de",
+    "emoji": "🇩🇪",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/de.svg"
+  },
+  {
+    "fifaCode": "GHA",
+    "name": "Ghana",
+    "iso2": "gh",
+    "emoji": "🇬🇭",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/gh.svg"
+  },
+  {
+    "fifaCode": "HAI",
+    "name": "Haiti",
+    "iso2": "ht",
+    "emoji": "🇭🇹",
+    "confederation": "CONCACAF",
+    "flagUrl": "https://flagcdn.com/ht.svg"
+  },
+  {
+    "fifaCode": "IRN",
+    "name": "Iran",
+    "iso2": "ir",
+    "emoji": "🇮🇷",
+    "confederation": "AFC",
+    "flagUrl": "https://flagcdn.com/ir.svg"
+  },
+  {
+    "fifaCode": "IRQ",
+    "name": "Iraq",
+    "iso2": "iq",
+    "emoji": "🇮🇶",
+    "confederation": "AFC",
+    "flagUrl": "https://flagcdn.com/iq.svg"
+  },
+  {
+    "fifaCode": "CIV",
+    "name": "Cote d'Ivoire",
+    "iso2": "ci",
+    "emoji": "🇨🇮",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/ci.svg"
+  },
+  {
+    "fifaCode": "JPN",
+    "name": "Japan",
+    "iso2": "jp",
+    "emoji": "🇯🇵",
+    "confederation": "AFC",
+    "flagUrl": "https://flagcdn.com/jp.svg"
+  },
+  {
+    "fifaCode": "JOR",
+    "name": "Jordan",
+    "iso2": "jo",
+    "emoji": "🇯🇴",
+    "confederation": "AFC",
+    "flagUrl": "https://flagcdn.com/jo.svg"
+  },
+  {
+    "fifaCode": "KOR",
+    "name": "Korea Republic",
+    "iso2": "kr",
+    "emoji": "🇰🇷",
+    "confederation": "AFC",
+    "flagUrl": "https://flagcdn.com/kr.svg"
+  },
+  {
+    "fifaCode": "MEX",
+    "name": "Mexico",
+    "iso2": "mx",
+    "emoji": "🇲🇽",
+    "confederation": "CONCACAF",
+    "flagUrl": "https://flagcdn.com/mx.svg"
+  },
+  {
+    "fifaCode": "MAR",
+    "name": "Morocco",
+    "iso2": "ma",
+    "emoji": "🇲🇦",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/ma.svg"
+  },
+  {
+    "fifaCode": "NED",
+    "name": "Netherlands",
+    "iso2": "nl",
+    "emoji": "🇳🇱",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/nl.svg"
+  },
+  {
+    "fifaCode": "NZL",
+    "name": "New Zealand",
+    "iso2": "nz",
+    "emoji": "🇳🇿",
+    "confederation": "OFC",
+    "flagUrl": "https://flagcdn.com/nz.svg"
+  },
+  {
+    "fifaCode": "NOR",
+    "name": "Norway",
+    "iso2": "no",
+    "emoji": "🇳🇴",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/no.svg"
+  },
+  {
+    "fifaCode": "PAN",
+    "name": "Panama",
+    "iso2": "pa",
+    "emoji": "🇵🇦",
+    "confederation": "CONCACAF",
+    "flagUrl": "https://flagcdn.com/pa.svg"
+  },
+  {
+    "fifaCode": "PAR",
+    "name": "Paraguay",
+    "iso2": "py",
+    "emoji": "🇵🇾",
+    "confederation": "CONMEBOL",
+    "flagUrl": "https://flagcdn.com/py.svg"
+  },
+  {
+    "fifaCode": "POR",
+    "name": "Portugal",
+    "iso2": "pt",
+    "emoji": "🇵🇹",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/pt.svg"
+  },
+  {
+    "fifaCode": "QAT",
+    "name": "Qatar",
+    "iso2": "qa",
+    "emoji": "🇶🇦",
+    "confederation": "AFC",
+    "flagUrl": "https://flagcdn.com/qa.svg"
+  },
+  {
+    "fifaCode": "KSA",
+    "name": "Saudi Arabia",
+    "iso2": "sa",
+    "emoji": "🇸🇦",
+    "confederation": "AFC",
+    "flagUrl": "https://flagcdn.com/sa.svg"
+  },
+  {
+    "fifaCode": "SCO",
+    "name": "Scotland",
+    "iso2": "gb-sct",
+    "emoji": "🏴",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/gb-sct.svg"
+  },
+  {
+    "fifaCode": "SEN",
+    "name": "Senegal",
+    "iso2": "sn",
+    "emoji": "🇸🇳",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/sn.svg"
+  },
+  {
+    "fifaCode": "RSA",
+    "name": "South Africa",
+    "iso2": "za",
+    "emoji": "🇿🇦",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/za.svg"
+  },
+  {
+    "fifaCode": "ESP",
+    "name": "Spain",
+    "iso2": "es",
+    "emoji": "🇪🇸",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/es.svg"
+  },
+  {
+    "fifaCode": "SUI",
+    "name": "Switzerland",
+    "iso2": "ch",
+    "emoji": "🇨🇭",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/ch.svg"
+  },
+  {
+    "fifaCode": "SWE",
+    "name": "Sweden",
+    "iso2": "se",
+    "emoji": "🇸🇪",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/se.svg"
+  },
+  {
+    "fifaCode": "TUN",
+    "name": "Tunisia",
+    "iso2": "tn",
+    "emoji": "🇹🇳",
+    "confederation": "CAF",
+    "flagUrl": "https://flagcdn.com/tn.svg"
+  },
+  {
+    "fifaCode": "TUR",
+    "name": "Turkiye",
+    "iso2": "tr",
+    "emoji": "🇹🇷",
+    "confederation": "UEFA",
+    "flagUrl": "https://flagcdn.com/tr.svg"
+  },
+  {
+    "fifaCode": "USA",
+    "name": "United States",
+    "iso2": "us",
+    "emoji": "🇺🇸",
+    "confederation": "CONCACAF",
+    "flagUrl": "https://flagcdn.com/us.svg"
+  },
+  {
+    "fifaCode": "URU",
+    "name": "Uruguay",
+    "iso2": "uy",
+    "emoji": "🇺🇾",
+    "confederation": "CONMEBOL",
+    "flagUrl": "https://flagcdn.com/uy.svg"
+  },
+  {
+    "fifaCode": "UZB",
+    "name": "Uzbekistan",
+    "iso2": "uz",
+    "emoji": "🇺🇿",
+    "confederation": "AFC",
+    "flagUrl": "https://flagcdn.com/uz.svg"
+  }
+]
